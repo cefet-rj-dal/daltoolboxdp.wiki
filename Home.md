@@ -37,7 +37,13 @@ devtools::install_github("cefet-rj-dal/daltoolboxdp", force=TRUE, dependencies=F
 
 ## Examples
 
-Examples: <https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/>
+- [Classification](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/classification)
+- [Autoenconders](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/autoencoder)
+- [Feature
+  Selection](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/feature-selection)
+- [Time
+  Series](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/timeseries)
+- [Sampling](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/sampling)
 
 
 ## Bugs and new features request
