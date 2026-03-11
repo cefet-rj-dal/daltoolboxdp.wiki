@@ -1,51 +1,47 @@
-# <img src='https://raw.githubusercontent.com/cefet-rj-dal/daltoolboxdp/master/inst/logo.png' align='centre' height='150' width='139'/> Python-Based Extensions for Data Analytics Workflows
+# <img src='https://raw.githubusercontent.com/cefet-rj-dal/daltoolboxdp/master/inst/logo.png' align='centre' height='150' width='139'/> DAL Toolbox Deep Python
 
 <!-- badges: start -->
 ![GitHub Repo stars](https://img.shields.io/github/stars/cefet-rj-dal/daltoolboxdp?logo=Github)
 ![GitHub Repo stars](https://cranlogs.r-pkg.org/badges/daltoolboxdp)
 <!-- badges: end -->
 
-Python-Based Extensions for Data Analytics Workflows provides Python-based extensions to enhance data analytics workflows, particularly for tasks involving data preprocessing and predictive modeling. It includes tools for:
+daltoolboxdp extends `daltoolbox` with Python-backed components, with emphasis on deep learning and Python-native modeling. In the package name, `dp` stands for **Deep Python**.
 
-- Data sampling and transformation  
-- Feature selection  
-- Balancing strategies (e.g., SMOTE)  
-- Model construction and tuning
+It currently focuses on:
 
-These capabilities leverage Python libraries via the `reticulate` interface, enabling seamless integration with the broader Python machine learning ecosystem. The package supports instance selection and hybrid workflows that combine R and Python functionalities for flexible and reproducible analytical pipelines.
+- Deep learning models backed by `torch`
+- Scikit-learn classifiers exposed through the `daltoolbox` API
+- Time-series forecasting models backed by Python
+- Integration of Python model objects into the `daltoolbox` architecture
+
+These capabilities rely on the `reticulate` bridge, so the package can keep the object and workflow conventions of `daltoolbox` while delegating training, encoding, and prediction to Python libraries such as `torch` and `scikit-learn`.
 
 The architecture is inspired by the **Experiment Lines** approach, which promotes modularity, extensibility, and interoperability across tools.  
 More information on Experiment Lines is available in [Ogasawara et al. (2009)](https://doi.org/10.1007/978-3-642-02279-1_20).
 
 ## Installation
 
-The latest version of Python-Based Extensions for Data Analytics Workflows at CRAN is available at:
+The latest version of DAL Toolbox Deep Python at CRAN is available at:
 <https://CRAN.R-project.org/package=daltoolboxdp>
 
-You can install the stable version of Python-Based Extensions for Data Analytics Workflows from CRAN with:
+You can install the stable version from CRAN with:
 
 ``` r
 install.packages("daltoolboxdp")
 ```
 
-You can install the development version of Python-Based Extensions for Data Analytics Workflows from GitHub [https://github.com/cefet-rj-dal/daltoolboxdp](https://github.com/cefet-rj-dal/daltoolboxdp) with:
+You can install the development version from GitHub [https://github.com/cefet-rj-dal/daltoolboxdp](https://github.com/cefet-rj-dal/daltoolboxdp) with:
 
 ``` r
 library(devtools)
-devtools::install_github("cefet-rj-dal/daltoolboxdp", force=TRUE, dependencies=FALSE, upgrade="never")
+devtools::install_github("cefet-rj-dal/daltoolboxdp", force = TRUE, dependencies = FALSE, upgrade = "never")
 ```
 
 ## Examples
 
 - [Classification](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/classification)
-- [Autoenconders](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/autoencoder)
-- [Feature
-  Selection](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/feature-selection)
-- [Time
-  Series](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/timeseries)
-- [Sampling](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/sampling)
-
+- [Autoencoders](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/autoencoder)
+- [Time Series](https://github.com/cefet-rj-dal/daltoolboxdp/tree/main/examples/timeseries)
 
 ## Bugs and new features request
 <https://github.com/cefet-rj-dal/daltoolboxdp/issues>
-
